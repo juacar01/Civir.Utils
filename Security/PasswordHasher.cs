@@ -4,7 +4,7 @@ using Konscious.Security.Cryptography;
 
 namespace Civir.Utils.Security;
 
-public class PasswordHasher
+public class PasswordHasher: IPasswordHasher
 {
 // Configuraciones recomendadas por OWASP
     private const int DegreeOfParallelism = 4;
